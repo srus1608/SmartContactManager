@@ -6,7 +6,8 @@ import { Observable } from 'rxjs';
   providedIn: 'root',
 })
 export class ProfileService {
-  backend_url='http://localhost:9090/api';
+  // backend_url='http://localhost:9090/api';
+  backend_url='http://ec2-98-94-13-239.compute-1.amazonaws.com:8080/api'
   http=inject(HttpClient);
  
 public save(profile:any):Observable<any>{
